@@ -521,6 +521,54 @@ document.addEventListener("input", (event) => {
 	emptyMessage?.classList.toggle("hidden", visibleCount > 0);
 })
 
+function relocateSettingsPanels() {
+	document.querySelectorAll<HTMLElement>("[data-settings-panel]").forEach((panel) => {
+		if (panel.parentElement === document.body) return;
+		panel.dataset.settingsRelocated = "true";
+		document.body.appendChild(panel);
+	})
+}
+
+relocateSettingsPanels()
+
+document.addEventListener("click", (event) => {
+	if (!(event.target instanceof Element)) return;
+
+	const openButton = event.target.closest<HTMLElement>("[data-settings-open]");
+	if (openButton) {
+		const panel = document.getElementById(openButton.dataset.settingsOpen ?? "");
+		if (panel) {
+			panel.hidden = false;
+			document.body.classList.add("settings-open");
+		}
+		return;
+	}
+
+	const closeButton = event.target.closest<HTMLElement>("[data-settings-close]");
+	if (closeButton) {
+		const panel = closeButton.closest<HTMLElement>("[data-settings-panel]");
+		if (panel) panel.hidden = true;
+		document.body.classList.remove("settings-open");
+	}
+})
+
+document.addEventListener("keydown", (event) => {
+	if (event.key !== "Escape") return;
+	document.querySelectorAll<HTMLElement>("[data-settings-panel]").forEach((panel) => {
+		panel.hidden = true;
+	});
+	document.body.classList.remove("settings-open");
+})
+
+document.addEventListener("swup:content:replace", () => {
+	document.querySelectorAll<HTMLElement>("[data-settings-panel]").forEach((panel) => {
+		if (panel.dataset.settingsRelocated === "true") panel.remove();
+		else panel.hidden = true;
+	});
+	document.body.classList.remove("settings-open");
+	relocateSettingsPanels();
+})
+
 </script>
 
 <script>

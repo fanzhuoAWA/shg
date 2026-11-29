@@ -5,12 +5,25 @@ export interface FriendCardProps {
   description: string;
   url: string;
   type?: "friend" | "tech" | "contributor";
+  settingId?: string;
 }
 
-const { name, avatar, description, url, type = "friend" } = Astro.props as FriendCardProps;
+const { name, avatar, description, url, type = "friend", settingId } = Astro.props as FriendCardProps;
 
 import { Image } from "astro:assets";
+import { readFileSync } from "node:fs";
 import { Icon } from "astro-icon/components";
+
+interface SettingData {
+  id: string;
+  images: string[];
+}
+
+const settings: SettingData[] = JSON.parse(
+  readFileSync(new URL("../../public/settings.json", import.meta.url), "utf-8"),
+);
+const setting = settings.find((item) => item.id === settingId);
+const panelId = `settings-panel-${encodeURIComponent(name)}`;
 
 const iconName = {
   friend: "lucide:users",
@@ -19,34 +32,77 @@ const iconName = {
 }[type];
 ---
 
-<div class="friend-card-wrapper">
-  <a href={url} target="_blank" rel="noopener noreferrer" class="card-link">
-    <div class="card-gradient">
-      <div class="avatar-wrapper">
-        <div class="avatar-ring">
-          {avatar ? (
-            <Image src={avatar} width={64} height={64} alt={name} class="avatar-img" />
-          ) : (
-            <div class="avatar-placeholder">{name.charAt(0)}</div>
-          )}
+<Fragment>
+  <div class="friend-card-wrapper">
+    <button
+      type="button"
+      class="settings-btn"
+      aria-label={`查看${name}的设定`}
+      data-settings-open={panelId}
+    >
+      <Icon name="fluent-emoji-high-contrast:artist-palette" class="settings-icon" />
+    </button>
+    <a href={url} target="_blank" rel="noopener noreferrer" class="card-link">
+      <div class="card-gradient">
+        <div class="avatar-wrapper">
+          <div class="avatar-ring">
+            {avatar ? (
+              <Image src={avatar} width={64} height={64} alt={name} class="avatar-img" />
+            ) : (
+              <div class="avatar-placeholder">{name.charAt(0)}</div>
+            )}
+          </div>
+        </div>
+        <h3 class="card-name">{name}</h3>
+        <div class="divider"></div>
+        <p class="card-desc">{description}</p>
+      </div>
+      <div class="card-footer">
+        <div class="visit-btn">
+          <Icon name={iconName} class="visit-icon" />
+          <span>访问主页</span>
         </div>
       </div>
-      <h3 class="card-name">{name}</h3>
-      <div class="divider"></div>
-      <p class="card-desc">{description}</p>
-    </div>
-    <div class="card-footer">
-      <div class="visit-btn">
-        <Icon name={iconName} class="visit-icon" />
-        <span>访问主页</span>
+    </a>
+  </div>
+
+  <div
+    id={panelId}
+    class="settings-modal"
+    data-settings-panel={panelId}
+    role="dialog"
+    aria-modal="true"
+    aria-label="设定"
+    hidden
+  >
+    <div class="settings-backdrop" data-settings-close></div>
+    <div class="settings-dialog">
+      <div class="settings-header">
+        <h2 class="settings-title">设定</h2>
+        <button type="button" class="settings-close" aria-label="关闭" data-settings-close>
+          <Icon name="material-symbols:close" class="settings-close-icon" />
+        </button>
+      </div>
+      <div class="settings-body">
+        {setting && setting.images.length > 0 ? (
+          setting.images.map((image) => (
+            <figure class="settings-figure">
+              <img src={image} alt={`${name}的设定`} />
+              <a href={image} download={`${name}-设定`} class="settings-download">下载图片</a>
+            </figure>
+          ))
+        ) : (
+          <p class="settings-empty">暂时未上传设定</p>
+        )}
       </div>
     </div>
-  </a>
-</div>
+  </div>
+</Fragment>
 
 <style>
 /* 基础样式（不包含动态背景色，由 JS 统一设置） */
 .friend-card-wrapper {
+  position: relative;
   border-radius: 1rem;
   overflow: hidden;
   box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
@@ -124,6 +180,137 @@ const iconName = {
 .visit-icon {
   width: 14px;
   height: 14px;
+}
+.settings-btn {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  z-index: 2;
+  width: 2rem;
+  height: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 0.5rem;
+  background: rgba(0, 0, 0, 0.06);
+  color: rgba(0, 0, 0, 0.75);
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+:global(.dark) .settings-btn {
+  background: rgba(255, 255, 255, 0.12);
+  color: rgba(255, 255, 255, 0.75);
+}
+.settings-btn:hover {
+  background: rgba(0, 0, 0, 0.12);
+  transform: scale(1.08);
+}
+:global(.dark) .settings-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+.settings-icon {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+.settings-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+.settings-modal[hidden] {
+  display: none;
+}
+.settings-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.72);
+}
+.settings-dialog {
+  position: relative;
+  z-index: 1;
+  box-sizing: border-box;
+  width: fit-content;
+  max-width: min(92vw, 64rem);
+  max-height: calc(100vh - 2rem);
+  overflow: hidden;
+  padding: 1.25rem;
+  border-radius: 1rem;
+  background: var(--card-bg);
+  color: var(--btn-content);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+}
+.settings-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+.settings-title {
+  margin: 0;
+  font-size: 1.25rem;
+  color: var(--primary);
+}
+.settings-close {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border: none;
+  border-radius: 0.5rem;
+  background: var(--btn-plain-bg-hover);
+  color: inherit;
+  cursor: pointer;
+}
+.settings-close-icon {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+.settings-body {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-height: calc(100vh - 7rem);
+  overflow-y: auto;
+}
+.settings-figure {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0;
+}
+.settings-figure img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  max-height: calc(100vh - 8rem);
+  object-fit: contain;
+  border-radius: 0.5rem;
+}
+.settings-download {
+  display: inline-block;
+  margin-top: 0.5rem;
+  text-align: center;
+  font-size: 0.875rem;
+  color: var(--primary);
+  text-decoration: none;
+}
+.settings-download:hover {
+  text-decoration: underline;
+}
+.settings-empty {
+  margin: 0;
+  padding: 2rem 0;
+  text-align: center;
+  color: var(--btn-content);
+}
+:global(body.settings-open) {
+  overflow: hidden;
 }
 </style>
 
