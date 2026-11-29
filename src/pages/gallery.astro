@@ -1,0 +1,69 @@
+---
+import { readFileSync } from "node:fs";
+import MainGridLayout from "@layouts/MainGridLayout.astro";
+import { Icon } from "astro-icon/components";
+
+interface GalleryImage {
+	name: string;
+	url: string;
+	category: string;
+	author: string;
+	date: string;
+}
+
+const filePath = new URL("../../public/gallery.json", import.meta.url);
+const images: GalleryImage[] = JSON.parse(readFileSync(filePath, "utf-8"));
+---
+
+<MainGridLayout title="图库" description="图库">
+	<div class="flex w-full rounded-[var(--radius-large)] overflow-hidden relative min-h-32">
+		<div class="card-base z-10 px-6 py-6 sm:px-9 relative w-full">
+			<div class="relative flex items-center h-11 mb-6 rounded-lg bg-black/[0.04] dark:bg-white/5">
+				<Icon
+					name="material-symbols:search"
+					class="absolute ml-3 text-[1.25rem] pointer-events-none text-black/30 dark:text-white/30"
+				/>
+				<input
+					id="gallery-search"
+					type="text"
+					autocomplete="off"
+					aria-label="搜索图库"
+					placeholder="搜索图片名称、作者或分类"
+					class="w-full h-full pl-10 pr-3 text-sm bg-transparent border-0 outline-none focus:outline-none focus:ring-0 text-black/75 dark:text-white/75 placeholder:text-black/30 dark:placeholder:text-white/30"
+				/>
+			</div>
+
+			{images.length === 0 ? (
+				<p class="text-[var(--primary)]">暂无图片，请在 public/gallery.json 中添加图片链接与名称。</p>
+			) : (
+				<Fragment>
+					<div id="gallery" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+						{images.map((image) => (
+							<figure
+								class="card-base m-0 overflow-hidden"
+								data-search={`${image.name} ${image.author} ${image.category} ${image.date}`.toLocaleLowerCase()}
+							>
+								<img
+									src={image.url}
+									alt={image.name}
+									loading="lazy"
+									class="w-full aspect-square object-cover cursor-zoom-in"
+								/>
+								<figcaption class="px-3 py-2 text-sm">
+									<div class="text-center font-medium text-90 truncate">{image.name}</div>
+									<div class="mt-1 flex items-center justify-center gap-1 text-xs text-50">
+										<span class="rounded bg-black/[0.04] px-1.5 dark:bg-white/10">{image.category}</span>
+										<span>·</span>
+										<span class="truncate">{image.author}</span>
+									</div>
+									<div class="mt-0.5 text-center text-xs text-30">{image.date}</div>
+								</figcaption>
+							</figure>
+						))}
+					</div>
+					<p id="gallery-empty" class="hidden text-[var(--primary)]">唔……我没有找到你说的东西唉</p>
+				</Fragment>
+			)}
+		</div>
+	</div>
+</MainGridLayout>

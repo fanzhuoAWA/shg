@@ -45,6 +45,11 @@ export const navBarConfig: NavBarConfig = {
 		LinkPreset.Archive,
 		LinkPreset.About,
 		{
+			name: "图库",
+			url: "/gallery/",
+			external: false,
+		},
+		{
 			name: "成员",       // 导航栏上显示的文字
 			url: "/members/",   // 对应的URL路径
 			external: false,    // 设置为false，表示是站内链接
