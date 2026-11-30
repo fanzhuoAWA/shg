@@ -531,6 +531,20 @@ function relocateSettingsPanels() {
 
 relocateSettingsPanels()
 
+function setSettingsScrollLock(locked: boolean) {
+	document.documentElement.classList.toggle("settings-open", locked);
+	document.body.classList.toggle("settings-open", locked);
+}
+
+function preventOuterScroll(event: Event) {
+	if (!document.body.classList.contains("settings-open")) return;
+	if (event.target instanceof Element && event.target.closest("[data-settings-scroll]")) return;
+	event.preventDefault();
+}
+
+document.addEventListener("wheel", preventOuterScroll, { passive: false })
+document.addEventListener("touchmove", preventOuterScroll, { passive: false })
+
 document.addEventListener("click", (event) => {
 	if (!(event.target instanceof Element)) return;
 
@@ -539,7 +553,7 @@ document.addEventListener("click", (event) => {
 		const panel = document.getElementById(openButton.dataset.settingsOpen ?? "");
 		if (panel) {
 			panel.hidden = false;
-			document.body.classList.add("settings-open");
+			setSettingsScrollLock(true);
 		}
 		return;
 	}
@@ -548,7 +562,7 @@ document.addEventListener("click", (event) => {
 	if (closeButton) {
 		const panel = closeButton.closest<HTMLElement>("[data-settings-panel]");
 		if (panel) panel.hidden = true;
-		document.body.classList.remove("settings-open");
+		setSettingsScrollLock(false);
 	}
 })
 
@@ -557,7 +571,7 @@ document.addEventListener("keydown", (event) => {
 	document.querySelectorAll<HTMLElement>("[data-settings-panel]").forEach((panel) => {
 		panel.hidden = true;
 	});
-	document.body.classList.remove("settings-open");
+	setSettingsScrollLock(false);
 })
 
 document.addEventListener("swup:content:replace", () => {
@@ -565,7 +579,7 @@ document.addEventListener("swup:content:replace", () => {
 		if (panel.dataset.settingsRelocated === "true") panel.remove();
 		else panel.hidden = true;
 	});
-	document.body.classList.remove("settings-open");
+	setSettingsScrollLock(false);
 	relocateSettingsPanels();
 })
 
