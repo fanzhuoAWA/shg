@@ -1,10 +1,11 @@
 ---
 import { getEntry, render } from "astro:content";
 import Markdown from "@components/misc/Markdown.astro";
+import { Icon } from "astro-icon/components";
+import FriendCard from "../components/FriendCard.astro";
 import I18nKey from "../i18n/i18nKey";
 import { i18n } from "../i18n/translation";
 import MainGridLayout from "../layouts/MainGridLayout.astro";
-import FriendCard from "../components/FriendCard.astro";
 
 const membersPost = await getEntry("spec", "members");
 
@@ -23,8 +24,23 @@ const { Content } = await render(membersPost);
                 你是飞屋成员但是不在此页面中？ <a class="transition link text-[var(--primary)] font-medium" target="_blank" href="mailto:fan_zhuo@outlook.com?body=%3CFriendCard%0A%20%20%20%20name%3D%22%22%20%3C%21--%20%E5%A7%93%E5%90%8D%20--%3E%0A%20%20%20%20avatar%3D%22%22%20%3C%21--%20%E5%A4%B4%E5%83%8F%EF%BC%88%E8%AF%B7%E8%87%AA%E8%A1%8C%E6%89%BE%E5%9B%BE%E5%BA%8A%E4%B8%8A%E4%BC%A0%EF%BC%89%20--%3E%0A%20%20%20%20description%3D%22%20%22%20%3C%21--%20%E7%AE%80%E4%BB%8B%20--%3E%0A%20%20%20%20url%3D%22%22%20%3C%21--%20%E4%B8%BB%E9%A1%B5%E9%93%BE%E6%8E%A5%20--%3E%0A%20%20%20%20type%3D%22contributor%22%0A%20%20%20%20settingId%3D%22%22%20%3C!--%20%E8%AE%BE%E5%AE%9A%E7%BC%96%E5%8F%B7%EF%BC%88%E6%B2%A1%E6%9C%89%E5%B0%B1%E7%95%99%E7%A9%BA%EF%BC%89%20--%3E%0A/%3E">请点击此处发送邮件</a>
             <br>
         </Markdown>
+        <div class="relative flex items-center h-11 mb-6 rounded-lg bg-black/[0.04] dark:bg-white/5" style="margin-top: 2rem;">
+            <Icon
+                name="material-symbols:search"
+                class="absolute ml-3 text-[1.25rem] pointer-events-none text-black/30 dark:text-white/30"
+            />
+            <input
+                id="member-search"
+                type="text"
+                autocomplete="off"
+                aria-label="搜索成员"
+                placeholder="搜索成员名称或介绍"
+                class="w-full h-full pl-10 pr-3 text-sm bg-transparent border-0 outline-none focus:outline-none focus:ring-0 text-black/75 dark:text-white/75 placeholder:text-black/30 dark:placeholder:text-white/30"
+            />
+        </div>
         <!-- 成员卡片网格 -->
-        <h2 class="text-2xl font-bold mb-6 flex items-center gap-2 section-title" style="color: var(--primary); margin-top: 2rem;">
+        <section data-member-section>
+        <h2 class="text-2xl font-bold mb-6 flex items-center gap-2 section-title" style="color: var(--primary); margin-top: 0;">
             <span>核心成员</span>
         </h2>
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-8">
@@ -95,6 +111,8 @@ const { Content } = await render(membersPost);
                 type="contributor"
             />
         </div>
+        </section>
+        <section data-member-section>
         <h2 class="text-2xl font-bold mb-6 flex items-center gap-2 section-title" style="color: var(--primary); margin-top: 2rem;">
             <span>正式成员Pro</span>
         </h2>
@@ -149,6 +167,8 @@ const { Content } = await render(membersPost);
                 type="contributor"
             />
         </div>
+        </section>
+        <section data-member-section>
         <h2 class="text-2xl font-bold mb-6 flex items-center gap-2 section-title" style="color: var(--primary); margin-top: 2rem;">
             <span>正式成员</span>
         </h2>
@@ -308,6 +328,8 @@ const { Content } = await render(membersPost);
                 type="contributor"
             />
         </div>
+        </section>
+        <section data-member-section>
         <h2 class="text-2xl font-bold mb-6 flex items-center gap-2 section-title" style="color: var(--primary); margin-top: 2rem;">
             <span>初步成员</span>
         </h2>
@@ -334,5 +356,7 @@ const { Content } = await render(membersPost);
                 type="contributor"
             />
         </div>
+        </section>
+        <p id="member-empty" class="hidden text-[var(--primary)]">唔……我没有找到你说的成员唉</p>
     </div>
 </MainGridLayout>

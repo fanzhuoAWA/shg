@@ -503,22 +503,52 @@ window.onresize = () => {
 }
 
 document.addEventListener("input", (event) => {
-	if (!(event.target instanceof HTMLInputElement) || event.target.id !== "gallery-search") return;
+	if (!(event.target instanceof HTMLInputElement)) return;
 
-	const gallery = document.getElementById("gallery");
-	const emptyMessage = document.getElementById("gallery-empty");
-	if (!gallery) return;
+	if (event.target.id === "gallery-search") {
+		const gallery = document.getElementById("gallery");
+		const emptyMessage = document.getElementById("gallery-empty");
+		if (!gallery) return;
 
-	const keyword = event.target.value.trim().toLocaleLowerCase();
-	let visibleCount = 0;
+		const keyword = event.target.value.trim().toLocaleLowerCase();
+		let visibleCount = 0;
 
-	gallery.querySelectorAll<HTMLElement>("[data-search]").forEach((card) => {
-		const matched = (card.dataset.search ?? "").includes(keyword);
-		card.classList.toggle("hidden", !matched);
-		if (matched) visibleCount += 1;
-	});
+		gallery.querySelectorAll<HTMLElement>("[data-search]").forEach((card) => {
+			const matched = (card.dataset.search ?? "").includes(keyword);
+			card.classList.toggle("hidden", !matched);
+			if (matched) visibleCount += 1;
+		});
 
-	emptyMessage?.classList.toggle("hidden", visibleCount > 0);
+		emptyMessage?.classList.toggle("hidden", visibleCount > 0);
+		return;
+	}
+
+	if (event.target.id === "member-search") {
+		const sections = document.querySelectorAll<HTMLElement>("[data-member-section]");
+		const keyword = event.target.value.trim().toLocaleLowerCase();
+		let visibleCount = 0;
+
+		sections.forEach((section) => {
+			let sectionVisibleCount = 0;
+
+			section.querySelectorAll<HTMLElement>(".friend-card-wrapper").forEach((card) => {
+				const searchableText = [
+					card.querySelector(".card-name")?.textContent,
+					card.querySelector(".card-desc")?.textContent,
+				]
+					.join(" ")
+					.toLocaleLowerCase();
+				const matched = searchableText.includes(keyword);
+				card.classList.toggle("hidden", !matched);
+				if (matched) sectionVisibleCount += 1;
+			});
+
+			section.classList.toggle("hidden", sectionVisibleCount === 0);
+			visibleCount += sectionVisibleCount;
+		});
+
+		document.getElementById("member-empty")?.classList.toggle("hidden", visibleCount > 0);
+	}
 })
 
 function relocateSettingsPanels() {
