@@ -41,6 +41,14 @@
         "type": "contributor"
       },
       {
+        "name": "社会蒙古",
+        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAPraw5WLV8xXQ7rDMV7F-Ge0zAj6GYAAjsWaxuZjnhU6Hwtshk_NysBAAMCAAN4AAM9BA.png",
+        "description": "第二执行官",
+        "url": "https://space.bilibili.com/1088304959",
+        "type": "contributor",
+        "settingId": "6"
+      },
+      {
         "name": "作业咪",
         "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAPLaiFU_DUSf5j77I-jg8vB-qutnVgAAucNaxsbpBBV6qheNpkMubcBAAMCAAN5AAM7BA.png",
         "description": "飞屋吉祥物设计者",
@@ -67,14 +75,6 @@
         "description": "",
         "url": "https://b23.tv/NIOPyYb",
         "type": "contributor"
-      },
-      {
-        "name": "巧克力小猫",
-        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAPraw5WLV8xXQ7rDMV7F-Ge0zAj6GYAAjsWaxuZjnhU6Hwtshk_NysBAAMCAAN4AAM9BA.png",
-        "description": "",
-        "url": "https://space.bilibili.com/1088304959",
-        "type": "contributor",
-        "settingId": "6"
       }
     ]
   },
