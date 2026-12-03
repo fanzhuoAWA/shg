@@ -156,7 +156,8 @@
         "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAOvah7U7qmdHld-1iQgB0NEghZqgWcAAhERaxsNVvFUKj-K9qoqDPEBAAMCAAN5AAM7BA.png",
         "description": "",
         "url": "https://b23.tv/wqHn2gv",
-        "type": "contributor"
+        "type": "contributor",
+        "settingId": "12"
       },
       {
         "name": "法兰卡",
@@ -306,6 +307,30 @@
         "url": "https://space.bilibili.com/519797315",
         "type": "contributor",
         "settingId": "9"
+      },
+      {
+        "name": "曲奇",
+        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAPyaxF4AxEd01V9m3D_nTWe520qLawAAroWaxvoiJFUyPEPgdHHYJwBAAMCAAN4AAM9BA.png",
+        "description": "",
+        "url": "",
+        "type": "contributor",
+        "settingId": "10"
+      },
+      {
+        "name": "依柠",
+        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAP0axF5I4kAAYJjE9IUlRIjx5fnH2_9AAK_Fmsb6IiRVDp3Vq03nEZ8AQADAgADeAADPQQ.png",
+        "description": "",
+        "url": "",
+        "type": "contributor",
+        "settingId": "11"
+      },
+      {
+        "name": "晚霞",
+        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAP2axF62HwxIUF04pb3Jh8px3fIbqQAAsMWaxvoiJFU4hKk90GXvAwBAAMCAAN5AAM9BA.png",
+        "description": "",
+        "url": "https://b23.tv/H3Imt0S",
+        "type": "contributor",
+        "settingId": "13"
       }
     ]
   },
