@@ -2,9 +2,9 @@
 
 Un tema estático para blogs construido con [Astro](https://astro.build).
 
-[**🖥️ Demostración en Vivo (Vercel)**](https://fuwari.vercel.app)
+[**🖥️ Demostración en Vivo**](https://shg.fanzhuo.xyz/)
 
-![Imagen de Vista Previa](https://raw.githubusercontent.com/saicaca/resource/main/fuwari/home.png)
+![Imagen de Vista Previa](https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAP6ayFBGKF4gzvPY7mxPPTqV6-JJ9YAAvgTaxuKYwhV8IGpk6tvZVkBAAMCAAN3AAM9BA.png)
 
 ## ✨ Características
 

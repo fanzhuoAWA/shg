@@ -2,9 +2,9 @@
 
 แม่แบบสำหรับเว็บบล็อกแบบ static สร้างด้วย [Astro](https://astro.build)
 
-[**🖥️ ตัวอย่างการใช้งานจริง (Vercel)**](https://fuwari.vercel.app)
+[**🖥️ ตัวอย่างการใช้งานจริง**](https://shg.fanzhuo.xyz/)
 
-![ภาพตัวอย่าง](https://raw.githubusercontent.com/saicaca/resource/main/fuwari/home.png)
+![ภาพตัวอย่าง](https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAP6ayFBGKF4gzvPY7mxPPTqV6-JJ9YAAvgTaxuKYwhV8IGpk6tvZVkBAAMCAAN3AAM9BA.png)
 
 ## ✨ คุณสมบัติ
 

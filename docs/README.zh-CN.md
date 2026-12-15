@@ -2,9 +2,9 @@
 
 基于 [Astro](https://astro.build) 开发的静态博客模板。
 
-[**🖥️在线预览（Vercel）**](https://fuwari.vercel.app)
+[**🖥️在线预览**](https://shg.fanzhuo.xyz/)
 
-![Preview Image](https://raw.githubusercontent.com/saicaca/resource/main/fuwari/home.png)
+![Preview Image](https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAP6ayFBGKF4gzvPY7mxPPTqV6-JJ9YAAvgTaxuKYwhV8IGpk6tvZVkBAAMCAAN3AAM9BA.png)
 
 ## ✨ 功能特性
 

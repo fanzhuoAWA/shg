@@ -2,9 +2,9 @@
 
 [Astro](https://astro.build)로 구축된 정적 블로그 템플릿입니다.
 
-[**🖥️미리보기 (Vercel)**](https://fuwari.vercel.app)
+[**🖥️미리보기**](https://shg.fanzhuo.xyz/)
 
-![Preview Image](https://raw.githubusercontent.com/saicaca/resource/main/fuwari/home.png)
+![Preview Image](https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAP6ayFBGKF4gzvPY7mxPPTqV6-JJ9YAAvgTaxuKYwhV8IGpk6tvZVkBAAMCAAN3AAM9BA.png)
 
 ## ✨ 특징
 

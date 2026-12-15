@@ -2,9 +2,9 @@
 
 Một mẫu blog tĩnh được xây bằng [Astro](https://astro.build).
 
-[**🖥️ Xem bản dùng thử (Vercel)**](https://fuwari.vercel.app)
+[**🖥️ Xem bản dùng thử**](https://shg.fanzhuo.xyz/)
 
-![Hình ảnh xem trước](https://raw.githubusercontent.com/saicaca/resource/main/fuwari/home.png)
+![Hình ảnh xem trước](https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAP6ayFBGKF4gzvPY7mxPPTqV6-JJ9YAAvgTaxuKYwhV8IGpk6tvZVkBAAMCAAN3AAM9BA.png)
 
 ## ✨ Tính năng
 

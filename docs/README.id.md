@@ -2,9 +2,9 @@
 
 Template blog statis yang dibangun dengan [Astro](https://astro.build).
 
-[**🖥️ Demo Langsung (Vercel)**](https://fuwari.vercel.app)
+[**🖥️ Demo Langsung**](https://shg.fanzhuo.xyz/)
 
-![Gambar Pratinjau](https://raw.githubusercontent.com/saicaca/resource/main/fuwari/home.png)
+![Gambar Pratinjau](https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAP6ayFBGKF4gzvPY7mxPPTqV6-JJ9YAAvgTaxuKYwhV8IGpk6tvZVkBAAMCAAN3AAM9BA.png)
 
 🌏 README dalam
 [**中文**](https://github.com/saicaca/fuwari/blob/main/docs/README.zh-CN.md) /
