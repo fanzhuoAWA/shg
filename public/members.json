@@ -12,11 +12,12 @@
       },
       {
         "name": "流星lihr",
-        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAPIaiFP-xJPgfa5Fc28lPNraTH3pd4AAtcNaxsbpBBVxeZh4I3QE-4BAAMCAAN3AAM7BA.png",
+        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAIBLWsihdCreq8EieVrIQ_8GxICVO17AAJKE2sbxZARVXEL9kZm6_zNAQADAgADeAADPQQ.jpg",
         "description": "飞屋工作室室长",
-        "url": "https://b23.tv/u7wzs3U",
+        "url": "https://b23.tv/F8q23vl",
         "type": "contributor",
-        "settingId": "2"
+        "settingId": "2",
+        "birthdayId": "survey-20261216-27"
       },
       {
         "name": "豹豹",
@@ -42,11 +43,12 @@
       },
       {
         "name": "社会蒙古",
-        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAPraw5WLV8xXQ7rDMV7F-Ge0zAj6GYAAjsWaxuZjnhU6Hwtshk_NysBAAMCAAN4AAM9BA.png",
+        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAIBLmsihdM5LxRAr8tupNpiVinQZeidAAJLE2sbxZARVRkBNcJOvXyJAQADAgADdwADPQQ.jpg",
         "description": "第二执行官",
         "url": "https://space.bilibili.com/1088304959",
         "type": "contributor",
-        "settingId": "6"
+        "settingId": "6",
+        "birthdayId": "survey-20261216-28"
       },
       {
         "name": "作业咪",
@@ -214,10 +216,12 @@
       },
       {
         "name": "灵儿",
-        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAOyah7W4HTSvHfTu01tsDdnM4DitRoAAhURaxsNVvFUZORYNvP_is8BAAMCAAN5AAM7BA.png",
+        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAIBKmsihchnPGIKEXDLbb-AoUaVcmV-AAJHE2sbxZARVYFf_MToH_55AQADAgADdwADPQQ.jpg",
         "description": "",
-        "url": "",
-        "type": "contributor"
+        "url": "https://space.bilibili.com/1918395229",
+        "type": "contributor",
+        "settingId": "35",
+        "birthdayId": "survey-20261216-29"
       },
       {
         "name": "钢管",
@@ -263,10 +267,12 @@
       },
       {
         "name": "三果",
-        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAPMaiFzlr78MszMuzMG--m4IPdQ8XYAAkwOaxsbpBBVh4FG0_mzS7sBAAMCAANtAAM7BA.png",
+        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAIBK2sihcw2vEUn-8FiA-EuExL6MGqiAAJIE2sbxZARVaEPCZl7ju3nAQADAgADbQADPQQ.jpg",
         "description": "",
-        "url": "https://space.bilibili.com/1231122001?spm_id_from=333.337.0.0",
-        "type": "contributor"
+        "url": "https://xhslink.com/o/8GyaghSsPV0",
+        "type": "contributor",
+        "settingId": "36",
+        "birthdayId": "survey-20261216-25"
       },
       {
         "name": "民英",
@@ -305,11 +311,12 @@
       },
       {
         "name": "冥",
-        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAPsaw5ZnlN1UJuvhmPI4KL9FDrUJRMAAkIWaxuZjnhUvYLwTKRhw_MBAAMCAANtAAM9BA.png",
+        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAIBLGsihc59_wlqHSi8vS7jCSTPm9DVAAJJE2sbxZARVU2cLjRAS8XXAQADAgADbQADPQQ.png",
         "description": "",
         "url": "https://space.bilibili.com/519797315",
         "type": "contributor",
-        "settingId": "4"
+        "settingId": "4",
+        "birthdayId": "survey-20261216-26"
       },
       {
         "name": "荷",
@@ -490,6 +497,15 @@
         "type": "contributor",
         "settingId": "26",
         "birthdayId": "survey-20261216-21"
+      },
+      {
+        "name": "芒冰",
+        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAIBLmsihdM5LxRAr8tupNpiVinQZeidAAJLE2sbxZARVRkBNcJOvXyJAQADAgADdwADPQQ.jpg",
+        "description": "",
+        "url": "https://b23.tv/Fxywjbl",
+        "type": "contributor",
+        "settingId": "38",
+        "birthdayId": "survey-20261216-24"
       }
     ]
   }
