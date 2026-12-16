@@ -70,11 +70,22 @@
         "type": "contributor"
       },
       {
-        "name": "琳梦SHC",
-        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAO1ah7X0D294JJYlCVQ9GYg-T6gbfYAAh0RaxsNVvFUxYmKIAGYS8wBAAMCAAN3AAM7BA.png",
+        "name": "琳梦",
+        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAIBFWsibzpRfN6ULjRqlCkcWD5s5vddAALsEmsbxZARVVR3V96ok7c8AQADAgADdwADPQQ.png",
         "description": "",
-        "url": "https://b23.tv/NIOPyYb",
-        "type": "contributor"
+        "url": "https://b23.tv/7w0dItB",
+        "type": "contributor",
+        "settingId": "28",
+        "birthdayId": "survey-20261216-19"
+      },
+      {
+        "name": "烤猫",
+        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAIBEmsiby5_poKinbzDS4rdnHx3kZHtAALoEmsbxZARVdoJBypbrXtXAQADAgADeQADPQQ.jpg",
+        "description": "审核员",
+        "url": "",
+        "type": "contributor",
+        "settingId": "31",
+        "birthdayId": "survey-20261216-16"
       }
     ]
   },
@@ -83,24 +94,21 @@
     "members": [
       {
         "name": "伍波",
-        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAO-ah7hhxuVOM_AE_Zs3teCQX-RwUkAAuwPaxsNVvlUXxRAt60FNbEBAAMCAAN5AAM7BA.png",
+        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAIBEWsibyuJf7KT3sKdfjosWzgwXxh-AALnEmsbxZARVaj_f9bAb06xAQADAgADeAADPQQ.png",
         "description": "",
-        "url": "https://b23.tv/Ufo1fQB",
-        "type": "contributor"
+        "url": "https://b23.tv/FzD3edN",
+        "type": "contributor",
+        "settingId": "32",
+        "birthdayId": "survey-20261216-15"
       },
       {
         "name": "南星",
-        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAOwah7WV-GwXFNhrV-dwL_Spd8ujfoAAhMRaxsNVvFUXek26oAwZzMBAAMCAANtAAM7BA.png",
+        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAIBEGsibybWsVJCcC77sWA3H52O__bGAALmEmsbxZARVRhGPd269IV1AQADAgADdwADPQQ.jpg",
         "description": "",
         "url": "https://space.bilibili.com/3546794466215995",
-        "type": "contributor"
-      },
-      {
-        "name": "烤猫",
-        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAPKaiFSrnQobBg7OJxICBJtyfo11qYAAt8NaxsbpBBVqXK-dr6C-fQBAAMCAAN3AAM7BA.png",
-        "description": "",
-        "url": "",
-        "type": "contributor"
+        "type": "contributor",
+        "settingId": "33",
+        "birthdayId": "survey-20261216-14"
       },
       {
         "name": "可叫ZV",
@@ -183,10 +191,12 @@
       },
       {
         "name": "来一壶玖",
-        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAO6ah7ZMMmi5yJRJ0ESJVn2_QM9rDAAAiERaxsNVvFUtNZ7oKYvqyEBAAMCAAN4AAM7BA.png",
+        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAIBFGsibzPEHESwPVASggsbpC5o13toAALrEmsbxZARVcLnndIT9j8EAQADAgADeQADPQQ.png",
         "description": "",
-        "url": "https://b23.tv/CC8SgbH",
-        "type": "contributor"
+        "url": "https://b23.tv/P22PM9v",
+        "type": "contributor",
+        "settingId": "29",
+        "birthdayId": "survey-20261216-18"
       },
       {
         "name": "电子凉茶_HARLEY",
@@ -320,11 +330,12 @@
       },
       {
         "name": "依柠",
-        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAP0axF5I4kAAYJjE9IUlRIjx5fnH2_9AAK_Fmsb6IiRVDp3Vq03nEZ8AQADAgADeAADPQQ.png",
+        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAIBD2sibx4KnZJzAAFCSXetHsO4nq4O9wAC5RJrG8WQEVUo5l0m-pG8iQEAAwIAA3gAAz0E.jpg",
         "description": "",
-        "url": "",
+        "url": "https://b23.tv/2iAG0Lg",
         "type": "contributor",
-        "settingId": "11"
+        "settingId": "34",
+        "birthdayId": "survey-20261216-13"
       },
       {
         "name": "晚霞",
@@ -333,6 +344,33 @@
         "url": "https://b23.tv/H3Imt0S",
         "type": "contributor",
         "settingId": "13"
+      },
+      {
+        "name": "秋依",
+        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAIBGWsib0nWsyD3D23erYwnbIBgVjSyAALwEmsbxZARVYrQLC5BTrTyAQADAgADbQADPQQ.jpg",
+        "description": "",
+        "url": "https://b23.tv/ZszMZWf",
+        "type": "contributor",
+        "settingId": "24",
+        "birthdayId": "survey-20261216-23"
+      },
+      {
+        "name": "不爱选泽",
+        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAIBFmsibz9jKBfGk8BvEL4cqOttgE37AALtEmsbxZARVSR-ZYTugGaAAQADAgADdwADPQQ.png",
+        "description": "",
+        "url": "https://space.bilibili.com/647027918",
+        "type": "contributor",
+        "settingId": "27",
+        "birthdayId": "survey-20261216-20"
+      },
+      {
+        "name": "雪糕/云鹤",
+        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAIBE2sibzAwqmYg99wxEvUnJ9TE3Z7LAALpEmsbxZARVV_IiW7kd84FAQADAgADeAADPQQ.png",
+        "description": "审核",
+        "url": "https://space.bilibili.com/3546813609020285",
+        "type": "contributor",
+        "settingId": "30",
+        "birthdayId": "survey-20261216-17"
       },
       {
         "name": "草履虫",
@@ -434,6 +472,24 @@
         "type": "contributor",
         "settingId": "21",
         "birthdayId": "survey-9"
+      },
+      {
+        "name": "杨莫",
+        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAIBGGsib0YUAV6gbgWZU9j3v4QM33O3AALvEmsbxZARVYP343NpOZcCAQADAgADdwADPQQ.jpg",
+        "description": "",
+        "url": "",
+        "type": "contributor",
+        "settingId": "25",
+        "birthdayId": "survey-20261216-22"
+      },
+      {
+        "name": "㳖涟",
+        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAIBF2sib0Or6I9kVLmwSQe3leO80jdrAALuEmsbxZARVX01trwDRVzkAQADAgADeQADPQQ.jpg",
+        "description": "",
+        "url": "https://b23.tv/GKyf7Jl",
+        "type": "contributor",
+        "settingId": "26",
+        "birthdayId": "survey-20261216-21"
       }
     ]
   }
