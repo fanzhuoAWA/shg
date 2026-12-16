@@ -122,7 +122,8 @@
         "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAOxah7WdnrYdRGtNxmJEidoWdTwnOEAAhQRaxsNVvFUrJo-64_RNOIBAAMCAAN4AAM7BA.png",
         "description": "",
         "url": "https://b23.tv/0vOWcEX",
-        "type": "contributor"
+        "type": "contributor",
+        "settingId": "14"
       },
       {
         "name": "粉汐",
@@ -314,7 +315,8 @@
         "description": "",
         "url": "",
         "type": "contributor",
-        "settingId": "10"
+        "settingId": "10",
+        "birthdayId": "survey-3"
       },
       {
         "name": "依柠",
@@ -331,6 +333,33 @@
         "url": "https://b23.tv/H3Imt0S",
         "type": "contributor",
         "settingId": "13"
+      },
+      {
+        "name": "草履虫",
+        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAIBAAFrIiUj8KzfcQlKGSjzWpNVXumz8wACzhFrG8WQEVUT_PkQn8BIPwEAAwIAA3cAAz0E.png",
+        "description": "",
+        "url": "https://b23.tv/9smpFia",
+        "type": "contributor",
+        "settingId": "22",
+        "birthdayId": "survey-12"
+      },
+      {
+        "name": "猫卷",
+        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAIBCWsiJUCzGsz_i51IBa2vE7nzuNHBAALXEWsbxZARVX4op-B4zdIaAQADAgADeQADPQQ.jpg",
+        "description": "",
+        "url": "https://b23.tv/Q9Ms6BW",
+        "type": "contributor",
+        "settingId": "15",
+        "birthdayId": "survey-7"
+      },
+      {
+        "name": "Sprinka_创造",
+        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAIBA2siJSumGrvNLWrnruOjXai-sKHZAALREWsbxZARVcV5jsAkZnhLAQADAgADeAADPQQ.jpg",
+        "description": "",
+        "url": "https://b23.tv/yseZK2l",
+        "type": "contributor",
+        "settingId": "23",
+        "birthdayId": "survey-4"
       }
     ]
   },
@@ -351,6 +380,60 @@
         "description": "",
         "url": "https://space.bilibili.com/52409374",
         "type": "contributor"
+      },
+      {
+        "name": "涵",
+        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAP7ayIk-IZAZ8_p0Fr3QdmcfyoutmAAAskRaxvFkBFVg6g9q4QAAffEAQADAgADeQADPQQ.png",
+        "description": "",
+        "url": "https://b23.tv/BeC07tp",
+        "type": "contributor",
+        "settingId": "16",
+        "birthdayId": "survey-11"
+      },
+      {
+        "name": "封禁",
+        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAP8ayIlFslLQP3oXpflO2pTXAWzleoAAsoRaxvFkBFVHAHb253Lk4QBAAMCAAN4AAM9BA.jpg",
+        "description": "史官",
+        "url": "https://b23.tv/kfqKrNv",
+        "type": "contributor",
+        "settingId": "17",
+        "birthdayId": "survey-10"
+      },
+      {
+        "name": "邪恶芒果精星仔",
+        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAIBC2siJUd5-zYcds6Oua_IlpJz3MMtAALZEWsbxZARVQ0NZLPR4oAhAQADAgADeAADPQQ.png",
+        "description": "",
+        "url": "https://b23.tv/BGNNTxA",
+        "type": "contributor",
+        "settingId": "18",
+        "birthdayId": "survey-8"
+      },
+      {
+        "name": "小蛇",
+        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAIBB2siJTnrfqBCf1F4zyQO0cNtGWc0AALVEWsbxZARVbUhufhrB1VdAQADAgADdwADPQQ.png",
+        "description": "",
+        "url": "https://b23.tv/R8GmWeg",
+        "type": "contributor",
+        "settingId": "19",
+        "birthdayId": "survey-6"
+      },
+      {
+        "name": "爱工作的德德",
+        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAIBBWsiJTH2UUI7ltRqediJgR8hK5j8AALTEWsbxZARVQV_8lly1hvVAQADAgADbQADPQQ.jpg",
+        "description": "",
+        "url": "https://b23.tv/56aLsgJ",
+        "type": "contributor",
+        "settingId": "20",
+        "birthdayId": "survey-5"
+      },
+      {
+        "name": "白色帝国",
+        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAIBDWsiJUvxi3o_CVkwQS7qvHkKFz9RAALbEWsbxZARVZVcuJgTLF_uAQADAgADeQADPQQ.png",
+        "description": "",
+        "url": "",
+        "type": "contributor",
+        "settingId": "21",
+        "birthdayId": "survey-9"
       }
     ]
   }

@@ -1,4 +1,5 @@
 ---
+import { readFileSync } from "node:fs";
 import "@fontsource/roboto/400.css";
 import "@fontsource/roboto/500.css";
 import "@fontsource/roboto/700.css";
@@ -70,6 +71,9 @@ const bannerOffsetByPosition = {
 };
 const bannerOffset =
 	bannerOffsetByPosition[siteConfig.banner.position || "center"];
+const birthdayData = JSON.parse(
+	readFileSync(new URL("../../public/birthdays.json", import.meta.url), "utf-8"),
+);
 ---
 
 <!DOCTYPE html>
@@ -148,9 +152,45 @@ const bannerOffset =
 		<link rel="alternate" type="application/rss+xml" title={profileConfig.name} href={`${Astro.site}rss.xml`}/>
 
 	</head>
-	<body class=" min-h-screen transition " class:list={[{"lg:is-home": isHomePage, "enable-banner": enableBanner}]}
+<body class=" min-h-screen transition " class:list={[{"lg:is-home": isHomePage, "enable-banner": enableBanner}]}
 		  data-overlayscrollbars-initialize
 	>
+	<div
+		id="birthday-banner"
+		class="hidden min-h-10 items-center justify-center gap-3 bg-red-700 px-12 py-2 text-center text-yellow-300"
+		role="status"
+		aria-live="polite"
+	>
+		<p id="birthday-banner-message" class="m-0 font-medium"></p>
+		<button
+			type="button"
+			class="absolute right-3 flex h-7 w-7 items-center justify-center rounded-full text-xl leading-none transition hover:bg-black/15 focus-visible:outline focus-visible:outline-2 focus-visible:outline-yellow-300"
+			aria-label="关闭生日祝福"
+			data-birthday-dismiss
+		>×</button>
+	</div>
+	<script is:inline define:vars={{ birthdayData }}>
+		const birthdayBanner = document.getElementById("birthday-banner");
+		const birthdayMessage = document.getElementById("birthday-banner-message");
+		const today = new Date();
+		const todayKey = `${String(today.getMonth() + 1).padStart(2, "0")}-${String(today.getDate()).padStart(2, "0")}`;
+		const birthdayNames = birthdayData
+			.filter(({ date }) => date.slice(5) === todayKey)
+			.map(({ name }) => name);
+
+		if (birthdayNames.length > 0 && birthdayBanner && birthdayMessage) {
+			const celebrants = birthdayNames.length === 1
+				? birthdayNames[0]
+				: `${birthdayNames.slice(0, -1).join("、")}和${birthdayNames[birthdayNames.length - 1]}`;
+			birthdayMessage.textContent = `祝${celebrants}生日快乐！`;
+			birthdayBanner.classList.remove("hidden");
+			birthdayBanner.classList.add("flex", "relative", "z-[100]");
+
+			birthdayBanner.querySelector("[data-birthday-dismiss]")?.addEventListener("click", () => {
+				birthdayBanner.remove();
+			});
+		}
+	</script>
 		<ConfigCarrier></ConfigCarrier>
 		<slot />
 
