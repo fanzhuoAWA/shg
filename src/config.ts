@@ -30,9 +30,8 @@ export const siteConfig: SiteConfig = {
 		depth: 2, // Maximum heading depth to show in the table, from 1 to 3
 	},
 	favicon: [
-		// Leave this array empty to use the default favicon
 		{
-		   src: '/src/assets/images/favicon.ico',    // Path of the favicon, relative to the /public directory
+		   src: '/favicon.ico',    // Static files in public are served from the site root
 		//   theme: 'light',              // (Optional) Either 'light' or 'dark', set only if you have different favicons for light and dark mode
 		   sizes: '48x48',              // (Optional) Size of the favicon, set only if you have favicons of different sizes
 		}
