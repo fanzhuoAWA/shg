@@ -270,10 +270,12 @@
       },
       {
         "name": "太极",
-        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAPJaiFR32jAGP_Bgm2hasWcS7i1MAsAAt0NaxsbpBBVnnuy0AMjhW0BAAMCAAN3AAM7BA.png",
+        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAIBXGsj0Oqne3vCwxVN1j_FQMzWhgHaAAIYHWsbxZAhVX6prOPtvrjoAQADAgADdwADPQQ.jpg",
         "description": "",
-        "url": "https://b23.tv/WHHtUFV",
-        "type": "contributor"
+        "url": "https://b23.tv/CnmBn64",
+        "type": "contributor",
+        "settingId": "55",
+        "birthdayId": "survey-20261217-50"
       },
       {
         "name": "三果",
@@ -299,11 +301,13 @@
         "type": "contributor"
       },
       {
-        "name": "Y.Psilon_Aurelia",
-        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAPPaiK7wU_CktnjOaLG8LgfV6xrGEoAAjETaxvgRhhVErjBvX1ppFYBAAMCAAN5AAM7BA.png",
+        "name": "YN / 樱楠",
+        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAIBWGsj0Ns1KNKs8OSBjlAWok85jJQUAAIUHWsbxZAhVY50R3fYuKEeAQADAgADdwADPQQ.jpg",
         "description": "",
         "url": "https://space.bilibili.com/2123534453",
-        "type": "contributor"
+        "type": "contributor",
+        "settingId": "51",
+        "birthdayId": "survey-20261217-46"
       },
       {
         "name": "ST生肉",
@@ -520,12 +524,12 @@
       },
       {
         "name": "白色帝国",
-        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAIBDWsiJUvxi3o_CVkwQS7qvHkKFz9RAALbEWsbxZARVZVcuJgTLF_uAQADAgADeQADPQQ.png",
+        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAIBVWsj0NQ8xbDogRaBfVrg7w8_CwP8AAIOHWsbxZAhVdGiya_J-_7NAQADAgADdwADPQQ.png",
         "description": "",
         "url": "",
         "type": "contributor",
         "settingId": "21",
-        "birthdayId": "survey-9"
+        "birthdayId": "survey-20261217-43"
       },
       {
         "name": "杨莫",
@@ -589,6 +593,60 @@
         "type": "contributor",
         "settingId": "39",
         "birthdayId": "survey-20261217-31"
+      },
+      {
+        "name": "凌绍",
+        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAIBW2sj0OiExL6dCO1gdOuYtfGlcbbcAAIXHWsbxZAhVfml0BuHNmsmAQADAgADdwADPQQ.jpg",
+        "description": "",
+        "url": "https://b23.tv/rW5vjFd",
+        "type": "contributor",
+        "settingId": "54",
+        "birthdayId": "survey-20261217-49"
+      },
+      {
+        "name": "附魔猫/颖范晓",
+        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAIBWmsj0OY-ZcJISkQKWGCcrB4hubhEAAIWHWsbxZAhVdDoPpzaVjAwAQADAgADdwADPQQ.jpg",
+        "description": "",
+        "url": "https://space.bilibili.com/1406573945",
+        "type": "contributor",
+        "settingId": "53",
+        "birthdayId": "survey-20261217-48"
+      },
+      {
+        "name": "星尔兰",
+        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAIBWWsj0N7dS7489qygf1sHnSpAyPgDAAIVHWsbxZAhVWP6h1JqurYLAQADAgADdwADPQQ.jpeg",
+        "description": "",
+        "url": "https://b23.tv/Nkkdtrs",
+        "type": "contributor",
+        "settingId": "52",
+        "birthdayId": "survey-20261217-47"
+      },
+      {
+        "name": "Dyz",
+        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAIBV2sj0NiukWuLTiB9PckSFiKDMbaDAAITHWsbxZAhVSFlisIKt1qWAQADAgADdwADPQQ.jpg",
+        "description": "",
+        "url": "https://xhslink.com/o/8CLQu1Kt8wc",
+        "type": "contributor",
+        "settingId": "50",
+        "birthdayId": "survey-20261217-45"
+      },
+      {
+        "name": "魔星魂灵",
+        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAIBVmsj0NYQqHjlkIxLvOOvuSrrlo5oAAIRHWsbxZAhVTkwglxc4QnmAQADAgADeQADPQQ.jpg",
+        "description": "",
+        "url": "",
+        "type": "contributor",
+        "settingId": "49",
+        "birthdayId": "survey-20261217-44"
+      },
+      {
+        "name": "屑yezi_我闲的（烨闲）",
+        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAIBVGsj0NGGF4_1UTrl7DJ6hBzXoJtrAAIMHWsbxZAhVashWJbwqCioAQADAgADdwADPQQ.jpg",
+        "description": "",
+        "url": "https://b23.tv/EmmtLY2",
+        "type": "contributor",
+        "settingId": "48",
+        "birthdayId": "survey-20261217-42"
       }
     ]
   }

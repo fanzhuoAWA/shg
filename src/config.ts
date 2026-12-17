@@ -12,8 +12,8 @@ export const siteConfig: SiteConfig = {
 	subtitle: "(*^▽^*)",
 	lang: "zh_CN", // Language code, e.g. 'en', 'zh_CN', 'ja', etc.
 	themeColor: {
-		hue: 195, // Default hue for the theme color, from 0 to 360. e.g. red: 0, teal: 200, cyan: 250, pink: 345
-		fixed: false, // Hide the theme color picker for visitors
+		hue: 235, // Default hue for the theme color, from 0 to 360. e.g. red: 0, teal: 200, cyan: 250, pink: 345
+		fixed: import.meta.env.PROD, // Allow changing the theme color during local development only
 	},
 	banner: {
 		enable: true,
