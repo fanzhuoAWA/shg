@@ -21,11 +21,12 @@
       },
       {
         "name": "豹豹",
-        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAOtah7TzQmk9QI5uKUSdLPnS-Bt0LgAAg4RaxsNVvFUViuh72rzpYEBAAMCAAN4AAM7BA.png",
+        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAIBPGsjccphoSfaa_Df88gEpwn_uuqsAALoE2sbxZAZVSz3N23axcMYAQADAgADbQADPQQ.jpg",
         "description": "先锋执事长",
-        "url": "https://space.bilibili.com/1632252296",
+        "url": "https://b23.tv/BLOfCwD",
         "type": "contributor",
-        "settingId": "3"
+        "settingId": "3",
+        "birthdayId": "survey-20261217-35"
       },
       {
         "name": "风云",
@@ -88,6 +89,15 @@
         "type": "contributor",
         "settingId": "31",
         "birthdayId": "survey-20261216-16"
+      },
+      {
+        "name": "原皮小鱼",
+        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAIBP2sjcdFX2v_XaHNzm-wdXlJUkG2oAALrE2sbxZAZVZThgk8OzGPqAQADAgADbQADPQQ.jpg",
+        "description": "",
+        "url": "https://b23.tv/CUbPCch",
+        "type": "contributor",
+        "settingId": "44",
+        "birthdayId": "survey-20261217-38"
       }
     ]
   },
@@ -405,20 +415,57 @@
         "type": "contributor",
         "settingId": "23",
         "birthdayId": "survey-4"
+      },
+      {
+        "name": "鱼瓶",
+        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAIBQWsjcdeDCYKbIByXAdtYq_Fcmm0YAALtE2sbxZAZVXGhmleutYy2AQADAgADdwADPQQ.png",
+        "description": "",
+        "url": "https://space.bilibili.com/601970317",
+        "type": "contributor",
+        "settingId": "46",
+        "birthdayId": "survey-20261217-40"
+      },
+      {
+        "name": "白易",
+        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAIBQmsjcdpTjmoqzMdsnbteHzl9-iyoAALuE2sbxZAZVYuM13ojkWKXAQADAgADdwADPQQ.jpg",
+        "description": "飞屋军服设计师",
+        "url": "https://b23.tv/KEa2od2",
+        "type": "contributor",
+        "settingId": "45",
+        "birthdayId": "survey-20261217-39"
+      },
+      {
+        "name": "法兰克南/KERNFALANK",
+        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAIBPmsjcdAkHHAMRR-eXFIuuudxePJ4AALqE2sbxZAZVT1I-LqFBS_eAQADAgADdwADPQQ.jpg",
+        "description": "",
+        "url": "https://b23.tv/deaqtMc",
+        "type": "contributor",
+        "settingId": "43",
+        "birthdayId": "survey-20261217-37"
+      },
+      {
+        "name": "沁狐/Mélusine",
+        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAIBPWsjccxd3r2ljJmbaQZO8cekMhmcAALpE2sbxZAZVWzSGl6C9kS5AQADAgADdwADPQQ.png",
+        "description": "",
+        "url": "https://b23.tv/AOUKnoQ",
+        "type": "contributor",
+        "settingId": "8",
+        "birthdayId": "survey-20261217-36"
+      },
+      {
+        "name": "LY",
+        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAIBO2sjccfaozvH1qaZTysFZBEjMqQhAALnE2sbxZAZVdf1O_KDQr_YAQADAgADeAADPQQ.gif",
+        "description": "",
+        "url": "https://xhslink.com/o/8KVdpOLXx5h",
+        "type": "contributor",
+        "settingId": "42",
+        "birthdayId": "survey-20261217-34"
       }
     ]
   },
   {
     "title": "初步成员",
     "members": [
-      {
-        "name": "沁狐小狐狸",
-        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAPTaiQmNxoFMl_Ye38in4vZ_b9p95AAApoPaxsjBClV76PTGfVWP9QBAAMCAAN5AAM7BA.png",
-        "description": "",
-        "url": "https://b23.tv/rZduwo3",
-        "type": "contributor",
-        "settingId": "8"
-      },
       {
         "name": "潇萍",
         "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAPUaigY48uz-94sWav_a2EZRojDg-QAAp4OaxvKakBVE3kpwuNDbcgBAAMCAAN5AAM7BA.png",
@@ -506,6 +553,42 @@
         "type": "contributor",
         "settingId": "38",
         "birthdayId": "survey-20261216-24"
+      },
+      {
+        "name": "卓卓",
+        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAIBQmsjcdpTjmoqzMdsnbteHzl9-iyoAALuE2sbxZAZVYuM13ojkWKXAQADAgADdwADPQQ.jpg",
+        "description": "米画师",
+        "url": "https://v.douyin.com/GP4CrkjfmPE/",
+        "type": "contributor",
+        "settingId": "47",
+        "birthdayId": "survey-20261217-41"
+      },
+      {
+        "name": "薄荷饼",
+        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAIBOmsjccKEFnU923unnBRmWHVigIvVAALlE2sbxZAZVYxxlUiEx4LpAQADAgADdwADPQQ.png",
+        "description": "滚木",
+        "url": "https://b23.tv/MWfgxhg",
+        "type": "contributor",
+        "settingId": "41",
+        "birthdayId": "survey-20261217-33"
+      },
+      {
+        "name": "摆烂狐卖破烂（白灵兰狐）",
+        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAIBOWsjcbuygKTJcv9eKjl6PgR-vSGGAALkE2sbxZAZVRW8IOtV9akKAQADAgADeQADPQQ.png",
+        "description": "",
+        "url": "https://b23.tv/ztVUSLw",
+        "type": "contributor",
+        "settingId": "40",
+        "birthdayId": "survey-20261217-32"
+      },
+      {
+        "name": "厘漓子",
+        "avatar": "https://image.fanzhuo.xyz/file/AgACAgUAAyEGAASKws10AAIBOGsjcbjrTpJ4WKKQ_YGeQYbqxrqnAALjE2sbxZAZVWQvK5yZGNmoAQADAgADeQADPQQ.jpg",
+        "description": "",
+        "url": "https://xhslink.com/o/2YuZENEns87",
+        "type": "contributor",
+        "settingId": "39",
+        "birthdayId": "survey-20261217-31"
       }
     ]
   }
